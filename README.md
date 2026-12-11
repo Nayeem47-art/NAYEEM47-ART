@@ -10,10 +10,24 @@
 
 ```python
 class Nayeem:
-    university = "IIUC (B.Sc. in CSE)"
-    knows      = ["C", "C++"]
-    learning   = ["Python backend", "FastAPI (on roadmap)"]
-    interest   = "Cybersecurity"
+
+    university = "IIUC | B.Sc. in Computer Science & Engineering"
+
+    skills = ["C", "C++"]
+
+    currently_learning = [
+        "Cybersecurity",
+        "Frontend Development"
+    ]
+
+    interests = (
+        "A technology enthusiast passionate about exploring "
+        "diverse fields of the tech industry, continuously "
+        "learning new skills, and transforming curiosity "
+        "into expertise."
+    )
+
+    motto = "Explore. Learn. Build. Innovate. "
 ```
 
 ## `> ls ./arsenal`
@@ -21,16 +35,6 @@ class Nayeem:
 <div align="center">
 <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,react,vite,tailwind,firebase,git,github,vscode&theme=dark&perline=6" />
 </div>
-
-## `> ls ./projects`
-
-```text
-drwx  TURTLES-game   turtle racing game
-drwx  Cineverse      movie discovery web app
-drwx  Comics-World   anime comics library
-```
-
-[`> open TURTLES-game`](https://github.com/Nayeem47-art/TURTLES-game)
 
 ## `> ./monitor --activity`
 
