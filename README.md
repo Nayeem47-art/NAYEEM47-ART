@@ -1,16 +1,41 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Nayeem47-art/NAYEEM47-ART** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./matrix.svg" width="100%" />
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=00FF41&center=true&vCenter=true&width=600&lines=%3E+Initializing+profile...;%3E+Loading+Python+backend+skills...;%3E+Curious+about+cybersecurity" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## `> cat about.py`
+
+```python
+class Nayeem:
+    university = "IIUC (B.Sc. in CSE)"
+    knows      = ["C", "C++"]
+    learning   = ["Python backend", "FastAPI (on roadmap)"]
+    interest   = "Cybersecurity"
+```
+
+## `> ls ./arsenal`
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,react,vite,tailwind,firebase,git,github,vscode&theme=dark&perline=6" />
+</div>
+
+## `> ls ./projects`
+
+```text
+drwx  TURTLES-game   turtle racing game
+drwx  Cineverse      movie discovery web app
+drwx  Comics-World   anime comics library
+```
+
+[`> open TURTLES-game`](https://github.com/Nayeem47-art/TURTLES-game)
+
+## `> ./monitor --activity`
+
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=Nayeem47-art&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=008F11" />
+
+<img src="https://raw.githubusercontent.com/Nayeem47-art/Nayeem47-art/output/snake.svg" width="100%" />
+</div>
