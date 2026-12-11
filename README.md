@@ -6,18 +6,18 @@
 
 </div>
 
-## `> cat about.txt`
+## `> ABOUT`
 
 <div align="center">
 <img src="./about.svg" width="100%" />
 </div>
 
-## `> ls ./arsenal`
+## `>ARSENAL`
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,react,vite,tailwind,firebase,git,github,vscode&theme=dark&perline=6" />
 </div>
-## `> ./connect --social`
+## `> CONNECT WITH ME`
 
 <div align="center">
 
@@ -30,7 +30,7 @@
 </a>
 
 </div>
-## `> ./monitor --activity`
+## `>ACTIVITY`
 
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=Nayeem47-art&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=008F11" />
