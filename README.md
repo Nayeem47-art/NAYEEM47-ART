@@ -17,7 +17,19 @@
 <div align="center">
 <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,react,vite,tailwind,firebase,git,github,vscode&theme=dark&perline=6" />
 </div>
+## `> ./connect --social`
 
+<div align="center">
+
+<a href="https://www.facebook.com/share/1KDw1KJLvt/">
+  <img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" />
+</a>
+
+<a href="https://www.instagram.com/nayeem_13_2005?knvt=MWRqZnlkZmFjbnZoNA==">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+</div>
 ## `> ./monitor --activity`
 
 <div align="center">
