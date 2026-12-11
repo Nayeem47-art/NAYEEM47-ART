@@ -6,29 +6,11 @@
 
 </div>
 
-## `> cat about.py`
+## `> cat about.txt`
 
-```python
-class Nayeem:
-
-    university = "IIUC | B.Sc. in Computer Science & Engineering"
-
-    skills = ["C", "C++"]
-
-    currently_learning = [
-        "Cybersecurity",
-        "Frontend Development"
-    ]
-
-    interests = (
-        "A technology enthusiast passionate about exploring "
-        "diverse fields of the tech industry, continuously "
-        "learning new skills, and transforming curiosity "
-        "into expertise."
-    )
-
-    motto = "Explore. Learn. Build. Innovate. "
-```
+<div align="center">
+<img src="./about.svg" width="100%" />
+</div>
 
 ## `> ls ./arsenal`
 
